@@ -1,0 +1,40 @@
+# Color settings
+![image](https://user-images.githubusercontent.com/48679831/170965160-761bfb55-ee58-4e92-9611-68c0777a5965.png)
+
+## Node background colors
+- Enabled: newly created nodes will have their custom color property enabled and set to the color of their respective group
+- Disabled: newly created nodes will not have custom colors enabled on them
+
+The groups are as follows:
+- Skeleton: skeleton nodes, skeleton preset nodes
+- Bone: bone nodes, bone preset nodes
+- Model: model nodes, model preset nodes
+- Section: section nodes
+- Animation: animation nodes, animation preset nodes
+- Operator: various special nodes (eg.: join lists, inspect data etc.)
+
+Important to note that the color settings only affect the nodes when they are created. Change to the settings here will make no change to already created nodes, and copies from already created nodes.
+
+# Validation settings
+![image](https://user-images.githubusercontent.com/48679831/170965191-724289c5-07b5-4559-98de-d01df1ad1777.png)
+
+## Warnings are errors
+- Enabled: validation fails on errors and warnings as well
+- Disable: validation only fails on errors
+
+This setting tells the scripts whether or not to consider warnings as data structure faults during validation.
+Normally, warnings are raised for faults that - while being semantically problematic - do not result in a faulty data structure. For safety reasons it is  recommended to leave this setting checked, however one may want to export an animation with unset selection property for example, and in that case this setting can be disabled.
+
+## Log
+- System console: the validation output log is printed to the System Console
+- Log file: the validation output log is printed to a model.cfg.log file in the set export directory
+
+If the export directory is not defined, the log is printed to the system console regardless of this setting.
+
+# Preset settings
+![image](https://user-images.githubusercontent.com/48679831/170965217-f1cd8a87-2458-4c10-b439-f5c42af91274.png)
+
+## Custom setup presets
+- The setting expects a valid path to an existing folder
+
+The folder should only have setup preset definition files. Visit the **[insert wiki page here]** for more info on them.
