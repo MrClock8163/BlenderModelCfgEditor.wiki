@@ -37,6 +37,7 @@ This node represents a generic rotation animation with all it's properties expos
 ## Properties
 - Name: see the node properties above
 - Axis: see the node properties above
+- Angle: see the node properties above
 - Override parent:
   - True: input socket for the respective property is enabled
   - False: input socket for the respective property is disabled
