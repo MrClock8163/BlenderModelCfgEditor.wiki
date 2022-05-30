@@ -15,6 +15,10 @@ The groups are as follows:
 
 Important to note that the color settings only affect the nodes when they are created. Change to the settings here will make no change to already created nodes, and copies from already created nodes.
 
+Default colors:
+
+![image](https://user-images.githubusercontent.com/48679831/170973316-139cdc46-1957-4dec-bb34-9dfb091e0cbd.png)
+
 # Validation settings
 ![image](https://user-images.githubusercontent.com/48679831/170965191-724289c5-07b5-4559-98de-d01df1ad1777.png)
 
