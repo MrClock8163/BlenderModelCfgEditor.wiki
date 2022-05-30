@@ -23,7 +23,7 @@ If an existing directory is set as export directory, creates model.cfg file and 
 ![image](https://user-images.githubusercontent.com/48679831/170968667-9a5796b4-1a1b-417b-820b-2490d9698b9c.png)
 
 ## Node setup presets
-Lists all available preset both built-in and custom (visit the **[insert to-be-created wiki page]** for more into).
+Lists all available preset both built-in and custom (visit the [custom presets page](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets) for more into).
 ## Insert preset
 Inserts the selected setup preset into the node tree. An error could be raised if the preset no longer exists (eg.: the preset file was moved out of it's folder).
 
