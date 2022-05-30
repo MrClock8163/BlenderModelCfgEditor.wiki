@@ -8,7 +8,7 @@ This node represents a generic skeleton class with all it's properties exposed.
 ![image](https://user-images.githubusercontent.com/48679831/170973805-6f8996ed-c0fe-4010-998d-a1f9d9cc6c4d.png)
 
 ## Properties
-- Name: name of the skeleton class, all skeletons must have unique names and follow the naming rules [CREATE WIKI PAGE FOR RULES]
+- Name: name of the skeleton class, all skeletons must have unique names and follow the [naming rules](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Naming-rules)
 
 ## Inputs
 - Parent: parent skeleton
