@@ -7,7 +7,7 @@ This node represets a copy of the parent model with all it's properties inherite
 ![image](https://user-images.githubusercontent.com/48679831/170990039-244665b2-8deb-40de-ad27-e6d6dd30f3e5.png)
 
 ## Properties
-- Name: name of the model class copy, all models must have unique names and follow the naming rules [CREATE WIKI PAGE FOR RULES]
+- Name: name of the model class copy, all models must have unique names and follow the [naming rules](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Naming-rules)
 
 ## Inputs
 - Parent: parent model to copy
