@@ -7,8 +7,7 @@ This node represents a generic model class with all it's properties exposed.
 ![image](https://user-images.githubusercontent.com/48679831/170986904-0f169208-8a8b-494f-9175-c779a6480997.png)
 
 ## Properties
-- Name: name of the model class, all models must have unique names and follow the naming rules [CREATE WIKI PAGE FOR RULES]
-
+- Name: name of the model class, all models must have unique names and follow the [naming rules](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Naming-rules)
 ## Inputs
 - Parent: parent model
 - Inherit sections: model to inherit section list from (often the same as parent)
