@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/48679831/170966072-c46b7623-ca39-4496-9b4d-30ec464a65d2.png)
 
 ## Inspect data
-This function is used in conjunction with the data inspector operator nodes. Visit the **[insert to-be-created wiki page]** for more info on them.
+This function is used in conjunction with the data inspector operator nodes. Visit the [Data inspector node](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Data-inspector) page for more info on them.
 
 When executed, this function executes the active data inspector nodes present in the node tree. They allow users to preview the output data of various nodes of the setup without validation taking place, therefor helping debugging if needed. The inspected data is printed out to the system console.
 
