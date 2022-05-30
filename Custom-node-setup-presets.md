@@ -17,25 +17,31 @@ Custom presets are loaded from an external folder which can be specified in the 
 Presets are defined in dictionaries callade `preset` in the preset py files. One file can only contain one preset definition.
 The dictionary must have 8 keys:
 
-### `"tag" = ''`
+### `"tag" : ''`
 The tag value is used to load and identify the presets in the preset menu in the sidebar. The value should be short, contain only alphanumeric characters and underscores. This value MUST NOT BE empty.
 
-### `"name" = ""`
+### `"name" : ""`
 The name value is what is visibly shown in the preset menu.
 
-### `"desc" = ""`
+### `"desc" : ""`
 The desc value is the description attached to the preset item in the preset menu.
 
-### `"nodes" = []`
+### `"nodes" : []`
 List of nodes to insert as part of the preset, indentified by their python class names as strings.
 
-### `"settings" = []`
+### `"x" : []`
+List of X coordinates of nodes (recommended to be 0 for first node, and the define other nodes relative to that)
+
+### `"y" : []`
+List of Y coordinates of nodes (recommended to be 0 for first node, and the define other nodes relative to that)
+
+### `"settings" : []`
 List of settings to change on the node before (important for list nodes) creating links.
 Each item in the list should be a list of three values:
 
 `[index of node in nodes field, "name of setting to change", new value of setting]`
 
-### `"links" = []`
+### `"links" : []`
 List of links to create between the nodes.
 Each item in the list should be a list of four values:
 
@@ -48,22 +54,24 @@ Each item in the list should be a list of four values:
 # file named sample.py
 
 preset = {
-  "tag" = 'SAMPLE',
-  "name" = "Sample preset",
-  "desc" = "This is a preset to showcase how to write a custom preset file
-  "nodes" = [
+  "tag" : 'SAMPLE',
+  "name" : "Sample preset",
+  "desc" : "This is a preset to showcase how to write a custom preset file",
+  "nodes" : [
     "MCFG_N_Skeleton",
     "MCFG_N_Model",
     "MCFG_N_BoneList",
     "MCFG_N_Bone",
     "MCFG_N_Bone"
   ],
-  "settings" = [
+  "x" : [0,200,-200,-400,-400],
+  "y" : [0,0,-100,-100,-220],
+  "settings" : [
     [2,"boneCount",2]
   ],
-  "links" = [
+  "links" : [
     [0,1,0,2],
-    [2,1,0,3],
+    [2,0,0,3],
     [3,2,0,0],
     [4,2,0,1]
   ]
