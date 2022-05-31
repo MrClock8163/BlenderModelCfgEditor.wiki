@@ -7,8 +7,7 @@ This wiki will provide info on the various functions of the nodes, their limits 
 
 Set of nodes included in the addon (may not be complete depending on the time of visiting this page, more may be added in later versions).
 
-![image](https://user-images.githubusercontent.com/48679831/171263773-8918ebed-fdf4-4189-b811-1986c8676aaa.png)
-
+![image](https://user-images.githubusercontent.com/48679831/171264772-55bfeea0-ddb5-43c1-9774-85030aa0caec.png)
 
 # Table of contents
 - Addon info
