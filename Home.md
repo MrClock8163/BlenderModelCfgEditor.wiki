@@ -14,7 +14,7 @@ This wiki will provide info on the various functions of the nodes, their limits 
   - [Validation and export](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Validation-and-export)
   - [Custom setup presets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets)
 - Sockets
-  - Socket types
+  - [Socket types](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Socket-types)
 - Nodes
   - [Overview](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node)
   - Skeleton
