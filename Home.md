@@ -62,4 +62,6 @@ This wiki will provide info on the various functions of the nodes, their limits 
     - [Float input](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Float-input)
     - [String input](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-String-input)
     - [Basic math](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Basic-math)
+  - Miscellaneous
     - [Data inspector](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Data-inspector)
+    - [Socket demostrative](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Socket-demostrative)
