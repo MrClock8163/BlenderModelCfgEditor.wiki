@@ -5,6 +5,11 @@ The addon utilizes Blender's custom node tree framework, and so is written in py
 
 This wiki will provide info on the various functions of the nodes, their limits and some tips on their best uses.
 
+Set of nodes included in the addon (may not be complete depending on the time of visiting this page, because more may be added in later versions).
+
+![image](https://user-images.githubusercontent.com/48679831/171263773-8918ebed-fdf4-4189-b811-1986c8676aaa.png)
+
+
 # Table of contents
 - Addon info
   - [Addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences)
