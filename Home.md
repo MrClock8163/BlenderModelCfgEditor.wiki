@@ -28,3 +28,38 @@ This wiki will provide info on the various functions of the nodes, their limits 
     - [Model class - Default](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Model-class:-Default)
     - [Model class - copy](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Model-class:-copy)
     - [Model class - ArmaMan](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Model-class:-ArmaMan)
+  - Bone
+    - [Bone item](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-item)
+    - [Bone list](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list)
+  - Bone preset
+    - [Bone list - weapon standards](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-weapon-standards)
+    - [Bone list - generator](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-generator)
+    - [Bone list - replace](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-replace)
+    - [Bone list - symmetrize](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-symmetrize)
+  - Section
+    - [Section item](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Section-item)
+    - [Section list](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Section-list)
+  - Animation
+    - [Animation class - translation](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-translation)
+    - [Animation class - translation X](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-translation-X)
+    - [Animation class - translation Y](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-translation-Y)
+    - [Animation class - translation Z](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-translation-Z)
+    - [Animation class - rotation](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotation)
+    - [Animation class - rotation X](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotation-X)
+    - [Animation class - rotation Y](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotation-Y)
+    - [Animation class - rotation Z](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotation-Z)
+    - [Animation class - hide](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-hide)
+  - Animation preset
+    - [Animation class - rotate muzzle flash](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotate-muzzle-flash)
+    - [Animation class - rotate trigger](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotate-trigger)
+    - [Animation class - move trigger](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-move-trigger)
+    - [Animation class - rotate selector](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotate-selector)
+    - [Animation class - hide sight](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-hide-sight)
+    - [Animation class - hide magazine](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-hide-magazine)
+    - [Animation list - hide bullets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-hide-bullets)
+  - Operator
+    - [Join lists](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Join-lists)
+    - [Float input](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Float-input)
+    - [String input](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-String-input)
+    - [Basic math](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Basic-math)
+    - [Data inspector](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Data-inspector)
