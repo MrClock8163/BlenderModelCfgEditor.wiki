@@ -30,10 +30,10 @@ The desc value is the description attached to the preset item in the preset menu
 List of nodes to insert as part of the preset, indentified by their python class names as strings.
 
 ### `"x" : []`
-List of X coordinates of nodes (recommended to be 0 for first node, and the define other nodes relative to that)
+List of X coordinates of nodes (recommended to be 0 for first node, and then define other nodes relative to that)
 
 ### `"y" : []`
-List of Y coordinates of nodes (recommended to be 0 for first node, and the define other nodes relative to that)
+List of Y coordinates of nodes (recommended to be 0 for first node, and then define other nodes relative to that)
 
 ### `"settings" : []`
 List of settings to change on the node before (important for list nodes) creating links.
