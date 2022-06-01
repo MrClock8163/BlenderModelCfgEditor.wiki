@@ -37,6 +37,7 @@ Set of nodes included in the addon (may not be complete depending on the time of
     - [Bone list](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list)
   - Bone preset
     - [Bone list - weapon standards](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-weapon-standards)
+    - [Bone list - house standards](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-house-standards)
     - [Bone list - generator](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-generator)
     - [Bone list - replace](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-replace)
     - [Bone list - symmetrize](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-symmetrize)
