@@ -7,15 +7,18 @@ This function is used in conjunction with the data inspector nodes. Visit the [D
 When executed, this function executes the active data inspector nodes present in the node tree. They allow users to preview the output data of various nodes of the setup without validation taking place, therefor helping debugging if needed. The inspected data is printed out to the system console.
 
 # Export
-![image](https://user-images.githubusercontent.com/48679831/170967178-4df5e8ac-14d8-4cf1-9580-a23ac3b8b9f8.png)
+![image](https://user-images.githubusercontent.com/48679831/171639229-14b170ae-7e77-431c-a6b5-c9f75cf9cb64.png)
 
 ## Validate setup
 Runs validation on the node tree setup and reports the results in a pop-up window.
 ## Directory
 The directory where the model.cfg file should be created during export.
 ## Ignore errors
-- Enabled: export the data to model.cfg format regardless of it's faults (NOT RECOMMENDED, USE FOR DEBUGGING ONLY)
-- Disabled: only export data to model.cfg format if it passes validation
+- True: export the data to model.cfg format regardless of it's faults (NOT RECOMMENDED, USE FOR DEBUGGING ONLY)
+- False: only export data to model.cfg format if it passes validation
+## Open file
+- True: the model.cfg file is automatically opened in the default text editor after export
+- False: the model.cfg file is not opened after export
 ## Export config
 If an existing directory is set as export directory, creates model.cfg file and exports data.
 
