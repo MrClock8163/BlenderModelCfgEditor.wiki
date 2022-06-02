@@ -63,6 +63,7 @@ Set of nodes included in the addon (may not be complete depending on the time of
     - [Animation class - hide magazine](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-hide-magazine)
     - [Animation list - hide bullets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-hide-bullets)
     - [Animation list - rotate doors](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/None:-Animation-list:-rotate-doors)
+    - [Animation list - hide glasses](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-hide-glasses)
   - Operator
     - [Join lists](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Join-lists)
     - [Float input](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Float-input)
