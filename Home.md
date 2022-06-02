@@ -15,6 +15,7 @@ Set of nodes included in the addon (may not be complete depending on the time of
   - [Sidebar tools](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Sidebar-tools)
   - [Header tools](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Header-tools)
 - Technicalities
+  - [Naming rules](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Naming-rules)
   - [Validation and export](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Validation-and-export)
   - [Custom setup presets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets)
 - Sockets
