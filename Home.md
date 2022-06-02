@@ -42,6 +42,7 @@ Set of nodes included in the addon (may not be complete depending on the time of
     - [Bone list - generator](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-generator)
     - [Bone list - replace](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-replace)
     - [Bone list - symmetrize](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-symmetrize)
+    - [Bone list - tank wheels](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Bone-list:-tank-wheels)
   - Section
     - [Section item](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Section-item)
     - [Section list](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Section-list)
