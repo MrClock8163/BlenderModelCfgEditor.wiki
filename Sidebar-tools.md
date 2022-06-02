@@ -7,7 +7,7 @@ This function is used in conjunction with the data inspector nodes. Visit the [D
 When executed, this function executes the active data inspector nodes present in the node tree. They allow users to preview the output data of various nodes of the setup without validation taking place, therefor helping debugging if needed. The inspected data is printed out to the system console.
 
 # Export
-![image](https://user-images.githubusercontent.com/48679831/171639229-14b170ae-7e77-431c-a6b5-c9f75cf9cb64.png)
+![image](https://user-images.githubusercontent.com/48679831/171643593-6b3f42c1-827f-4f2e-b1f0-04f1c8538b75.png)
 
 ## Validate setup
 Runs validation on the node tree setup and reports the results in a pop-up window.
@@ -23,7 +23,7 @@ The directory where the model.cfg file should be created during export.
 If an existing directory is set as export directory, creates model.cfg file and exports data.
 
 # Presets
-![image](https://user-images.githubusercontent.com/48679831/170968667-9a5796b4-1a1b-417b-820b-2490d9698b9c.png)
+![image](https://user-images.githubusercontent.com/48679831/171643638-07490806-1443-42cb-be13-73a3f5ef3db1.png)
 
 ## Node setup presets
 Lists all available preset both built-in and custom (visit the [custom presets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets) page for more into).
@@ -31,7 +31,7 @@ Lists all available preset both built-in and custom (visit the [custom presets](
 Inserts the selected setup preset into the node tree. An error could be raised if the preset no longer exists (eg.: the preset file was moved out of it's folder).
 
 # Documentation
-![image](https://user-images.githubusercontent.com/48679831/170969364-ede815f4-1b3e-43fc-8f22-7d89d26d2a46.png)
+![image](https://user-images.githubusercontent.com/48679831/171643685-70a5fb35-1982-475a-b0ea-a5d512342078.png)
 
 # Open addon wiki
 Opens the home page of this wiki.
