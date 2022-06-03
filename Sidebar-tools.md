@@ -1,5 +1,17 @@
-# Inspect
-![image](https://user-images.githubusercontent.com/48679831/170966072-c46b7623-ca39-4496-9b4d-30ec464a65d2.png)
+# Tools
+![image](https://user-images.githubusercontent.com/48679831/171966070-6ff3b397-396b-49a1-a42c-b632d24197ca.png)
+
+## Bones from model
+This function allows to quickly generate bone item nodes from the selected vertex groups of the selected mesh.
+
+![image](https://user-images.githubusercontent.com/48679831/171966272-501a7aee-3900-4702-b69e-800b6a517fc6.png)
+![image](https://user-images.githubusercontent.com/48679831/171966319-035dd696-d2f6-4534-9c45-0814abd79756.png)
+
+## Sections from model
+This functions allows to quickly generate section lists from the selected vertex groups of the selected mesh.
+
+![image](https://user-images.githubusercontent.com/48679831/171966435-81595d19-e003-4592-a754-e13c3781d2b4.png)
+![image](https://user-images.githubusercontent.com/48679831/171966449-55dde2a2-6d36-4d1a-973e-38560ec21015.png)
 
 ## Inspect data
 This function is used in conjunction with the data inspector nodes. Visit the [Data inspector node](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Data-inspector) page for more info on them.
@@ -7,10 +19,13 @@ This function is used in conjunction with the data inspector nodes. Visit the [D
 When executed, this function executes the active data inspector nodes present in the node tree. They allow users to preview the output data of various nodes of the setup without validation taking place, therefor helping debugging if needed. The inspected data is printed out to the system console.
 
 # Export
-![image](https://user-images.githubusercontent.com/48679831/171643593-6b3f42c1-827f-4f2e-b1f0-04f1c8538b75.png)
+![image](https://user-images.githubusercontent.com/48679831/171966689-06e3f648-24c3-4acd-8eef-356e7d1754f5.png)
 
 ## Validate setup
 Runs validation on the node tree setup and reports the results in a pop-up window.
+
+![image](https://user-images.githubusercontent.com/48679831/171966522-9af3f490-3fed-4a12-8570-0cce67933008.png)
+
 ## Directory
 The directory where the model.cfg file should be created during export.
 ## Ignore errors
@@ -31,7 +46,7 @@ Lists all available preset both built-in and custom (visit the [custom presets](
 Inserts the selected setup preset into the node tree. An error could be raised if the preset no longer exists (eg.: the preset file was moved out of it's folder).
 
 # Documentation
-![image](https://user-images.githubusercontent.com/48679831/171643685-70a5fb35-1982-475a-b0ea-a5d512342078.png)
+![image](https://user-images.githubusercontent.com/48679831/171966717-c6958f37-9d7b-4954-a0ee-3d20b8d04eb5.png)
 
 # Open addon wiki
 Opens the home page of this wiki.
