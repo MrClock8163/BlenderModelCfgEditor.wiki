@@ -68,6 +68,7 @@ Set of nodes included in the addon (may not be complete depending on the time of
     - [Animation list - rotate doors](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/None:-Animation-list:-rotate-doors)
     - [Animation list - move doors](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-move-doors)
     - [Animation list - hide glasses](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-hide-glasses)
+    - [Animation list - tank wheels](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-tank-wheels)
   - Operator
     - [Join lists](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Join-lists)
     - [Float input](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Float-input)
