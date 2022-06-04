@@ -33,7 +33,7 @@ This node represents a generic rotation animation with all it's properties expos
 - Angle1: end angle
 
 # Sidebar
-![image](https://user-images.githubusercontent.com/48679831/171049366-faaedbb3-c936-4f73-8e13-f4b2feee0a80.png)
+![image](https://user-images.githubusercontent.com/48679831/172021289-1d86d405-0026-40e6-91fc-bd9bfe16970c.png)
 
 ## Properties
 - Name: see the node properties above
