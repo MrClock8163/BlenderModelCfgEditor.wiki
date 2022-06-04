@@ -4,7 +4,7 @@ This node represents a generic translation animation with all it's properties ex
 ![image](https://user-images.githubusercontent.com/48679831/171047136-32cda0fa-0cf5-45e6-8085-f0ccfcd1621b.png)
 
 # Node
-![image](https://user-images.githubusercontent.com/48679831/171047231-f2ae4fdd-81cb-4d81-8207-8624d7c3a2bc.png)
+![image](https://user-images.githubusercontent.com/48679831/172021167-2082a83d-e022-445c-9275-068bfca4f448.png)
 
 ## Properties
 - Name: name of the animation class, all animations must have unique names and follow the [naming rules](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Naming-rules)
@@ -29,7 +29,7 @@ This node represents a generic translation animation with all it's properties ex
 - Offset1: end offset along the axis
 
 # Sidebar
-![image](https://user-images.githubusercontent.com/48679831/171048159-f143b884-b53e-48e5-a197-1cacfe51147c.png)
+![image](https://user-images.githubusercontent.com/48679831/172021214-d8f2e417-c20c-4f34-b39c-12e8559bf61c.png)
 
 ## Properties
 - Name: see the node properties above
