@@ -6,7 +6,7 @@ The node can be used to search through a bone list, and replace certain name par
 ![image](https://user-images.githubusercontent.com/48679831/171044200-f924d3c6-d937-41a8-ac82-bbde29a303c4.png)
 
 # Node
-![image](https://user-images.githubusercontent.com/48679831/171044437-fa7794db-bee0-43a8-8d99-62d89c2bb6a9.png)
+![image](https://user-images.githubusercontent.com/48679831/172021048-2e731720-2767-4d39-99a8-f393c6778fae.png)
 
 ## Properties
 - Replace: string to replace in the bone names
