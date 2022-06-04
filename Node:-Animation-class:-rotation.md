@@ -4,7 +4,8 @@ This node represents a generic rotation animation with all it's properties expos
 ![image](https://user-images.githubusercontent.com/48679831/171049056-5e542452-99f0-486d-a623-2bae16d5b9ce.png)
 
 # Node
-![image](https://user-images.githubusercontent.com/48679831/171049104-8701ce07-0bd9-4361-b362-f9a30d7939ee.png)
+![image](https://user-images.githubusercontent.com/48679831/172021111-a65ba8df-2ce4-4863-a8b1-59d5c792d560.png)
+
 
 ## Properties
 - Name: name of the animation class, all animations must have unique names and follow the [naming rules](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Naming-rules)
