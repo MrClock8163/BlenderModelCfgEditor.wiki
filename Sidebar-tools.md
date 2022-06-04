@@ -19,7 +19,7 @@ This function is used in conjunction with the data inspector nodes. Visit the [D
 When executed, this function executes the active data inspector nodes present in the node tree. They allow users to preview the output data of various nodes of the setup without validation taking place, therefor helping debugging if needed. The inspected data is printed out to the system console.
 
 # Export
-![image](https://user-images.githubusercontent.com/48679831/171966689-06e3f648-24c3-4acd-8eef-356e7d1754f5.png)
+![image](https://user-images.githubusercontent.com/48679831/172020249-340bf01a-474f-4d9e-b493-5d9e13176747.png)
 
 ## Validate setup
 Runs validation on the node tree setup and reports the results in a pop-up window.
@@ -38,12 +38,27 @@ The directory where the model.cfg file should be created during export.
 If an existing directory is set as export directory, creates model.cfg file and exports data.
 
 # Presets
-![image](https://user-images.githubusercontent.com/48679831/171643638-07490806-1443-42cb-be13-73a3f5ef3db1.png)
+![image](https://user-images.githubusercontent.com/48679831/172020266-760af811-f465-4e8f-b496-0b14347b3878.png)
 
 ## Node setup presets
 Lists all available preset both built-in and custom (visit the [custom presets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets) page for more into).
 ## Insert preset
 Inserts the selected setup preset into the node tree. An error could be raised if the preset no longer exists (eg.: the preset file was moved out of it's folder).
+## New custom preset
+The option is only visible if a proper custom preset folder is set in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences).
+
+If the current node tree contains any nodes, the function promps the user for three necessary informations, then generates a [custom setup preset file](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets) in the specified directory.
+
+![image](https://user-images.githubusercontent.com/48679831/172020480-3fc56b97-4130-435a-95d3-bd60edcf0e67.png)
+
+The function will raise errors if:
+- there are no nodes in the node tree
+- there are invalid (red) connections present in the node tree
+- the preset name is left blank
+- the preset indentifier is left blank, or conflicts with an already existing preset
+
+Important to note that not all node settings are saved in the generated presets. Generally speaking, only those properties are saved that change the expected value of the node (number items in list nodes, axis type in animations, scope in animation presets etc.).
+
 
 # Documentation
 ![image](https://user-images.githubusercontent.com/48679831/171966717-c6958f37-9d7b-4954-a0ee-3d20b8d04eb5.png)
