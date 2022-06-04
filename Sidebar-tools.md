@@ -57,7 +57,8 @@ The function will raise errors if:
 - the preset name is left blank
 - the preset indentifier is left blank, or conflicts with an already existing preset
 
-Important to note that not all node settings are saved in the generated presets. Generally speaking, only those properties are saved that change the expected value of the node (number items in list nodes, axis type in animations, scope in animation presets etc.).
+Important to note that all present nodes are included in the generated preset (always make sure there are no nodes that should not be in the saved result), and not all node settings are saved. Generally speaking, only those properties are saved that change the expected value of the node (number items in list nodes, axis type in animations, scope in animation presets etc.).
+
 
 
 # Documentation
