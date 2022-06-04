@@ -1,5 +1,5 @@
 # Color settings
-![image](https://user-images.githubusercontent.com/48679831/170965160-761bfb55-ee58-4e92-9611-68c0777a5965.png)
+![image](https://user-images.githubusercontent.com/48679831/172020922-85f4c9a9-f865-4a61-b4e3-fb00e81d186d.png)
 
 ## Node background colors
 - Enabled: newly created nodes will have their custom color property enabled and set to the color of their respective group
@@ -20,7 +20,7 @@ Default colors:
 ![image](https://user-images.githubusercontent.com/48679831/170973316-139cdc46-1957-4dec-bb34-9dfb091e0cbd.png)
 
 # Validation settings
-![image](https://user-images.githubusercontent.com/48679831/170965191-724289c5-07b5-4559-98de-d01df1ad1777.png)
+![image](https://user-images.githubusercontent.com/48679831/172020934-c57cad48-f51f-49bf-af04-4c856dde1c29.png)
 
 ## Warnings are errors
 - Enabled: validation fails on errors and warnings as well
@@ -36,7 +36,7 @@ Normally, warnings are raised for faults that - while being semantically problem
 If the export directory is not defined, the log is printed to the system console regardless of this setting.
 
 # Preset settings
-![image](https://user-images.githubusercontent.com/48679831/170965217-f1cd8a87-2458-4c10-b439-f5c42af91274.png)
+![image](https://user-images.githubusercontent.com/48679831/172020993-87a18fe8-d4b4-4625-b22b-dad36d7d80ec.png)
 
 ## Custom setup presets
 - The setting expects a valid path to an existing folder
