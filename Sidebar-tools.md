@@ -38,14 +38,21 @@ The directory where the model.cfg file should be created during export.
 If an existing directory is set as export directory, creates model.cfg file and exports data.
 
 # Presets
-![image](https://user-images.githubusercontent.com/48679831/172020266-760af811-f465-4e8f-b496-0b14347b3878.png)
+![image](https://user-images.githubusercontent.com/48679831/172072701-80cf1e8a-735d-42ef-878a-3f1364ab4828.png)
 
 ## Node setup presets
 Lists all available preset both built-in and custom (visit the [custom presets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets) page for more into).
+
+Built-in presets are indicated by the ![box collection](https://user-images.githubusercontent.com/48679831/172072739-f7aa65da-79a9-46c6-b32c-87f812fe71e7.png) icon, while custom presets are indicated by ![folder icon](https://user-images.githubusercontent.com/48679831/172072780-8074e46e-dcf3-40c5-9a72-18a1e1322c4f.png).
+
+The description field of the selected item is also displayed at the bottom of the section.
+
 ## Insert preset
 Inserts the selected setup preset into the node tree. An error could be raised if the preset no longer exists (eg.: the preset file was moved out of it's folder).
+## Load/Reload presets
+This function serves as a means to forcefully clear the list and reload the presets. This action is automatically done during certain operations (e.g.: beforing trying to insert a preset, setting a custom preset folder in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences) etc.), but it may need to be triggered manually on some occasions (e.g.: when first loading the addon, when a preset file was manually moved into, or removed from the preset folder etc.).
 ## New custom preset
-The option is only visible if a proper custom preset folder is set in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences).
+The option is only enabled, if a proper custom preset folder is set in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences).
 
 If the current node tree contains any nodes, the function promps the user for three necessary informations, then generates a [custom setup preset file](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets) in the specified directory.
 
@@ -58,8 +65,10 @@ The function will raise errors if:
 - the preset indentifier is left blank, or conflicts with an already existing preset
 
 Important to note that all present nodes are included in the generated preset (always make sure there are no nodes that should not be in the saved result), and not all node settings are saved. Generally speaking, only those properties are saved that change the expected value of the node (number items in list nodes, axis type in animations, scope in animation presets etc.).
+## Delete custom preset
+Deletes preset file from the preset folder, and automatically reloads the preset list.
 
-
+Important to note that only custom presets can be deleted.
 
 # Documentation
 ![image](https://user-images.githubusercontent.com/48679831/171966717-c6958f37-9d7b-4954-a0ee-3d20b8d04eb5.png)
