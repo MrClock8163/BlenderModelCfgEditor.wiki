@@ -17,3 +17,5 @@ This node generates hide animations to hide bullets in a magazine.
 - ID length: character lenght of generated indices, shorter values will be filled up with leading zeros
 - First bullet: first bullet to animate
 - Last bullet: last bullet to animate
+
+Important: the preset expects that the bullets are indexed in reverse order, meaning that the 1st bullet is not the one that would in reality go first into the chamber, but the first bullet selection to be hidden, so technically the last bullet in the magazine
