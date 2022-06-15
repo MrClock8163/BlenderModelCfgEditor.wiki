@@ -1,11 +1,13 @@
 # Output data
-This node generates a list of bones for turrets
+This node generates a list of bones for a standard turret
 
-![image](https://user-images.githubusercontent.com/48679831/171747124-4b1a8225-3481-47ba-85cb-ad7039bef14a.png)
+![image](https://user-images.githubusercontent.com/48679831/173900688-0f49a48e-2269-4d3e-ba0f-f43ddb61ac9c.png)
 
 # Node
-![image](https://user-images.githubusercontent.com/48679831/171748194-bb41b5ad-91c5-46b2-8a09-eea12e975f2a.png)
+![image](https://user-images.githubusercontent.com/48679831/173900758-36135d5e-17da-4559-9eae-09616d390bd9.png)
 
 ## Properties
-- Turrets: number of turrets to generate bones for
-- Commander: whether commander optic bone should be created (it will be always parented to the main turret if Turrets > 1)
+- ID: identifier of the turret, this value is inserted into the generated bone names (can be left empty)
+
+## Inputs
+- Parent: parent bone, or name of the bone to which the generated turret bone should be parented
