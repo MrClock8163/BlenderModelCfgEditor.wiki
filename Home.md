@@ -77,4 +77,5 @@ Set of nodes included in the addon (may not be complete depending on the time of
     - [Basic math](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Basic-math)
   - Miscellaneous
     - [Data inspector](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Data-inspector)
+    - [Custom script](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Custom-script)
     - [Socket demostrative](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Socket-demostrative)
