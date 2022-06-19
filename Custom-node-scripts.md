@@ -8,10 +8,10 @@ A few ready-made, simple scripts are available in the Templates menu of the text
 
 ![image](https://user-images.githubusercontent.com/48679831/174247399-e3b8abfc-b00a-4d5e-9439-84e07b71a375.png)
 
-# Script structure
+# Script requirements
 The custom scripts generally speaking are traditional python scripts that are executed by the [Custom script](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Custom-script) during processing. There are only a few restrictions or obligations regarding input and output.
 
-## Inputs
+## Input
 Just like with any python script, parameters can be "hard-coded" into the script itself, but it helps with re-usability if the inputs can be changed without touching the script itself. In the case of the these scripts, it can be done by adding input sockets to the script node. The processed data of the connected nodes is available in the `input_#INDEX#` (where `#INDEX#` is replaced by the 0 based index of the input socket) variables inside the scripts.
 
 Since a node script is a very specific application, it is not recommended to make these scripts overly fool proof, it is not worth the processing resources, since the script will most likely be only used the writer itself.
@@ -20,3 +20,89 @@ Since a node script is a very specific application, it is not recommended to mak
 The output of the script must be set into a variable called `result`, if the variable is not present in the script, the node will return `""`.
 
 The output data can practically be anything from numbers, strings, bones, lists. It is important to note though that returning a skeleton or model class from this node is pointless, because the processing of the node tree looks for those in the respective hard-coded skeleton and model class nodes.
+
+# Data structure
+The addon uses a set of classes underlying classes to translate the visual node tree, to the format of the model configs. These classes can be used in custom node scripts to emulate the output of other hard-coded nodes of the addon as needed. The classes can be accessed through one of the sub-modules of the addon.
+```py
+import BlenderModelCfgEditor.utility_data as Data
+```
+Each class has a set of class variables that store the related data, such as the name of the class and the relevant parent. Some variables must be declared for the constructor function when instanciating the class, while other variables get a default value that can be modified later. Those variables that are not mandatory can be set to take the value `"_HIDE_"` in order to suppress them in the class. While the values of the variables can be directly read or set by referencing their names, but the preferred way is accessing them through the `.Get("variable name")` and `.Set("variable name","new value")` methods. (Keep in mind that the variable names in the `Get` and `Set` methods are case sensitive)
+
+In the list below, only those class methods are shown that are useful in the context of custom scripted nodes (the processing, validation and other function specific methods are not).
+
+## Bone
+```py
+Data.Bone("bone name","bone parent name")
+```
+The constructor of the `Bone` class expects two arguments. Both arguments are mandatory, but the second argument is allowed to take `""` value, when no parent is to be set.
+
+Class variables:
+
+|Variable|Type|Default|Description|
+|---|---|---|---|
+|`name`|`str`|mandatory|name of the bone|
+|`parent`|`str`|mandatory|name of the parent bone|
+
+## Skeleton
+```py
+Data.Skeleton("skeleton name","skeleton parent name")
+```
+The constructor of the `Skeleton` class expects two arguments. Both arguments are mandatory, but the second argument is allowed to take `""` value, when no parent is to be set.
+
+Class variables:
+
+|Variable|Type|Default|Description|
+|---|---|---|---|
+|`name`|`str`|mandatory|name of the skeleton|
+|`parent`|`str`|mandatory|name of the parent skeleton|
+|`isDiscrete`|`bool`|`True`|whether or not the bone selections in the model are supposed to be discrete|
+|`skeletonInherit`|`str`|`""`|skeleton class to inherit bones from|
+|`skeletonBones`|list of `Bone`|`[]`|list of bones of the skeleton|
+|`pivotsModel`|`str`|`"_HIDE_"`|path to model to define bone pivot points for IK type animations|
+
+Class methods:
+
+|Method|Parameters|Description|
+|---|---|---|
+|`AddBone(new bone)`|- `Bone`|adds new bone to the `skeletonBones` list variable of the class|
+
+## Animation
+```py
+Data.Animation("animation name","animation type","animation parent name")
+```
+The constructor of the `Animation` class expects two arguments. All arguments are mandatory, but the third argument is allowed to take `""` value, when no parent is to be set.
+The second argument can take one of the following values:
+- translation
+- translationX
+- translationY
+- translationZ
+- rotation
+- rotationX
+- rotationY
+- rotationZ
+- hide
+
+Class variables:
+
+|Variable|Type|Default|Description|
+|---|---|---|---|
+|`name`|`str`|mandatory|name of the animation|
+|`parent`|`str`|mandatory|name of the parent animation|
+|`animType`|`str`|mandatory|type of the animation|
+|`source`|`str`|`""`|name of the animation source|
+|`sourceAddress`|`str`|`"clamp"`|source address type (clamp, mirror or loop)|
+|`selection`|`str`|`""`|name of the model selection (bone) to animate|
+|`memory`|`bool`|`True`|whether or not the axis of the animation is defined in the memory LOD of the model|
+|`axis`|`str`|`""`|name of the axis selection|
+|`begin`|`str`|`"_HIDE_"`|name of the first point of the axis|
+|`end`|`str`|`"_HIDE_"`|name of the second point of the axis|
+|`minValue`|`float`|`0.0`|lower bound of the animation phase interval|
+|`maxValue`|`float`|`1.0`|upper bound of the animation phase interval|
+|`typeMinValue`|`float`|`0.0`|first type specific value (offset0, angle0, hideValue)|
+|`typeMaxValue`|`float`|`1.0`|second type specific value (offset1, angle1, unhideValue)|
+
+## Model
+```py
+Data.Model("model name","model parent name",inherit animations)
+```
+The constructor of the `Model` class expects three arguments. Two arguments are mandatory, but the second argument is allowed to take `""` value, when no parent is to be set. The third argument is optional and expects a boolean value.
