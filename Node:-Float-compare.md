@@ -9,6 +9,7 @@ The node returns the logical result of the performed comparison.
 ## Properties
 - Comparison type:
   - A = B: equal
+  - A != B: not equal
   - A > B: greater than
   - A >= B : greater than or equal
   - A < B: less than
