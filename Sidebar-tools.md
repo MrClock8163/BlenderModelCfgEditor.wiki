@@ -50,7 +50,7 @@ The description field of the selected item is also displayed at the bottom of th
 ## Insert preset
 Inserts the selected setup preset into the node tree. An error could be raised if the preset no longer exists (eg.: the preset file was moved out of it's folder).
 ## Load/Reload presets
-This function serves as a means to forcefully clear the list and reload the presets. This action is automatically done during certain operations (e.g.: beforing trying to insert a preset, setting a custom preset folder in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences) etc.), but it may need to be triggered manually on some occasions (e.g.: when first loading the addon, when a preset file was manually moved into, or removed from the preset folder etc.).
+This function serves as a means to forcefully clear the list and reload the presets. This action is automatically done during certain operations (e.g.: before trying to insert a preset, setting a custom preset folder in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences) etc.), but it may need to be triggered manually on some occasions (e.g.: when first loading the addon, when a preset file was manually moved into, or removed from the preset folder etc.).
 ## New custom preset
 The option is only enabled, if a proper custom preset folder is set in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences).
 
