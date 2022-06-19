@@ -41,7 +41,7 @@ If an existing directory is set as export directory, creates model.cfg file and 
 ![image](https://user-images.githubusercontent.com/48679831/172072701-80cf1e8a-735d-42ef-878a-3f1364ab4828.png)
 
 ## Node setup presets
-Lists all available preset both built-in and custom (visit the [custom presets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets) page for more into).
+Lists all available presets both built-in and custom (visit the [custom presets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets) page for more into).
 
 Built-in presets are indicated by the ![box collection](https://user-images.githubusercontent.com/48679831/172072739-f7aa65da-79a9-46c6-b32c-87f812fe71e7.png) icon, while custom presets are indicated by ![folder icon](https://user-images.githubusercontent.com/48679831/172072780-8074e46e-dcf3-40c5-9a72-18a1e1322c4f.png).
 
