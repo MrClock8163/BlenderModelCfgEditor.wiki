@@ -64,10 +64,10 @@ Each item in the list should be a list of four values:
 List of settings to apply after the creation of links. The format of this field is the same as the settings field.
 
 ## Example
-```
-# file named example.json
-# file is included in the examples folder of the addon
+File name: example.json
 
+File is included in the examples folder of the addon.
+```json
 {
     "custom": true,
     "tag": "EXAMPLE",
