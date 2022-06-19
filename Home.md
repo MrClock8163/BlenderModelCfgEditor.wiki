@@ -74,6 +74,7 @@ Set of nodes included in the addon (may not be complete depending on the time of
   - Operator
     - [Join lists](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Join-lists)
     - [Float input](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Float-input)
+    - [Float compare](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Float-compare)
     - [String input](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-String-input)
     - [Basic math](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Basic-math)
   - Miscellaneous
