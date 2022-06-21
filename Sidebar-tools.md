@@ -51,20 +51,23 @@ The description field of the selected item is also displayed at the bottom of th
 Inserts the selected setup preset into the node tree. An error could be raised if the preset no longer exists (eg.: the preset file was moved out of it's folder).
 ## Load/Reload presets
 This function serves as a means to forcefully clear the list and reload the presets. This action is automatically done during certain operations (e.g.: before trying to insert a preset, setting a custom preset folder in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences) etc.), but it may need to be triggered manually on some occasions (e.g.: when first loading the addon, when a preset file was manually moved into, or removed from the preset folder etc.).
+
 ## New custom preset
 The option is only enabled, if a proper custom preset folder is set in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences).
 
 If the current node tree contains any nodes, the function promps the user for three necessary informations, then generates a [custom setup preset file](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-setup-presets) in the specified directory.
 
-![image](https://user-images.githubusercontent.com/48679831/172020480-3fc56b97-4130-435a-95d3-bd60edcf0e67.png)
+![image](https://user-images.githubusercontent.com/48679831/174848010-421da085-23c0-4cae-812c-f7a6db8f58e2.png)
 
 The function will raise errors if:
 - there are no nodes in the node tree
 - there are invalid (red) connections present in the node tree
 - the preset name is left blank
-- the preset indentifier is left blank, or conflicts with an already existing preset
 
-Important to note that all present nodes are included in the generated preset (always make sure there are no nodes that should not be in the saved result), and not all node settings are saved. Generally speaking, only those properties are saved that change the expected value of the node (number items in list nodes, axis type in animations, scope in animation presets etc.).
+The function may raise error depending on the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences) if a file name conflict occurs.
+
+Important to note that all present nodes are included in the generated preset (always make sure there are no nodes that should not be in the saved result), and not all node settings are saved. Generally speaking, only those properties are saved that change the expected value of the node (number of items in list nodes, axis type in animations, scope in animation presets etc.).
+
 ## Delete custom preset
 Deletes preset file from the preset folder, and automatically reloads the preset list.
 
