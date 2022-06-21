@@ -66,7 +66,7 @@ Set of nodes included in the addon (may not be complete depending on the time of
     - [Animation class - hide sight](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-hide-sight)
     - [Animation class - hide magazine](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-hide-magazine)
     - [Animation list - hide bullets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-hide-bullets)
-    - [Animation list - rotate doors](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/None:-Animation-list:-rotate-doors)
+    - [Animation list - rotate doors](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-rotate-doors)
     - [Animation list - move doors](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-move-doors)
     - [Animation list - hide glasses](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-hide-glasses)
     - [Animation list - tank wheels](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-tank-wheels)
