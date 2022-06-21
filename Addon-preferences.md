@@ -24,7 +24,7 @@ Default colors:
 
 ## Warnings are errors
 - Enabled: validation fails on errors and warnings as well
-- Disable: validation only fails on errors
+- Disabled: validation only fails on errors
 
 This setting tells the scripts whether or not to consider warnings as data structure faults during validation.
 Normally, warnings are raised for faults that - while being semantically problematic - do not result in a faulty data structure. For safety reasons it is  recommended to leave this setting checked, however one may want to export an animation with unset selection property for example, and in that case this setting can be disabled.
@@ -36,9 +36,15 @@ Normally, warnings are raised for faults that - while being semantically problem
 If the export directory is not defined, the log is printed to the system console regardless of this setting.
 
 # Preset settings
-![image](https://user-images.githubusercontent.com/48679831/172020993-87a18fe8-d4b4-4625-b22b-dad36d7d80ec.png)
+![image](https://user-images.githubusercontent.com/48679831/174845961-93b92617-ab86-4135-ba4b-1892881ff2a8.png)
 
 ## Custom setup presets
 - The setting expects a valid path to an existing folder
 
 The folder should only have setup preset definition files. Visit the **[insert wiki page here]** for more info on them.
+
+## Replace old
+- Enabled: in case a file name conflict occurs with an already existing file during preset generation, the existing file is overwritten by the new one
+- Disabled: in case of file name conflict, the preset generation is aborted
+
+Note that due to the timestamp included in the generated file names, the probability of a file name conflict is practically zero (but the possibility cannot be ruled out).
