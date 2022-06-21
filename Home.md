@@ -1,5 +1,9 @@
 # Arma 3 model config editor Blender addon
 
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/48679831/174893537-f5ff49de-2058-43af-86f6-4a888ad16f82.png" width="200">
+</p>
+
 The goal of this project is to create an intuitive, node based interface to compose model.cfg files that are necessary for custom models in Arma 3.
 The addon utilizes Blender's custom node tree framework, and so is written in python.
 
