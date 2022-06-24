@@ -76,6 +76,7 @@ Set of nodes included in the addon (may not be complete depending on the time of
     - [Animation list - hide glasses](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-hide-glasses)
     - [Animation list - tank wheels](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-tank-wheels)
     - [Animation list - car wheels](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-car-wheels)
+    - [Animation list - car steering wheels](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-car-steering-wheels)
     - [Animation list - turret](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list:-turret)
   - Operator
     - [Join lists](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Join-lists)
