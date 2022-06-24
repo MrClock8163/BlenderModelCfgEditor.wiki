@@ -6,7 +6,7 @@ The rotation animations expect the wheel axes to be names as `wheel_X_Y_axis`, w
 ![image](https://user-images.githubusercontent.com/48679831/171835069-cfed67fe-aef4-489f-8764-c1ef9afa8953.png)
 
 # Node
-![image](https://user-images.githubusercontent.com/48679831/171835621-116187a2-b31b-433e-87b1-717b86dc77be.png)
+![image](https://user-images.githubusercontent.com/48679831/175553389-a96f75dd-976a-4b5d-b53e-b5de46836318.png)
 
 ## Properties
 - Fixed: number of wheels that will only have spin animation, and no damping (e.g.: sprockets)
