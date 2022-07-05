@@ -13,8 +13,7 @@ This node represents a generic model class with all it's properties exposed.
 - Inherit sections: model to inherit section list from (often the same as parent)
 - Skeleton: skeleton the model uses
 - Section list: list of sections (in config aka. hiddenSelections)
-- Animation list: list of animations (only exposed if a skeleton is specified, or the model is not overriding the skeleton derived from the parent)
-
+- Animation list: list of animations
 # Sidebar
 ![image](https://user-images.githubusercontent.com/48679831/170987682-f7189ca6-8f8a-4ce8-85c6-9292463226e6.png)
 
