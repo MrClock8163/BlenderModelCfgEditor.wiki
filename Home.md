@@ -54,15 +54,8 @@ Set of nodes included in the addon (may not be complete depending on the time of
     - [Section item](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Section-item)
     - [Section list](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Section-list)
   - Animation
-    - [Animation class - translation](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-translation)
-    - [Animation class - translation X](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-translation-X)
-    - [Animation class - translation Y](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-translation-Y)
-    - [Animation class - translation Z](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-translation-Z)
-    - [Animation class - rotation](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotation)
-    - [Animation class - rotation X](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotation-X)
-    - [Animation class - rotation Y](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotation-Y)
-    - [Animation class - rotation Z](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotation-Z)
-    - [Animation class - hide](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-hide)
+    - [Animation class](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class)
+    - [Animation list](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-list)
   - Animation preset
     - [Animation class - rotate muzzle flash](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotate-muzzle-flash)
     - [Animation class - rotate trigger](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Animation-class:-rotate-trigger)
