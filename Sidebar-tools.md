@@ -18,8 +18,28 @@ This function is used in conjunction with the data inspector nodes. Visit the [D
 
 When executed, this function executes the active data inspector nodes present in the node tree. They allow users to preview the output data of various nodes of the setup without validation taking place, therefor helping debugging if needed. The inspected data is printed out to the system console.
 
+# Import
+![image](https://user-images.githubusercontent.com/48679831/179423603-a66acddd-8ccf-4f0f-ad61-cc7fca1bd41f.png)
+
+The contents of the panel are only enabled if the Arma 3 Tools installation folder is set in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences).
+
+Visit the [import](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Import) page for more information on the import process.
+
+## Links
+- None: none of the links are created
+- Only essentials: only the essential links (parenting, unique values etc.) are created, connections to list nodes are omitted
+- All: all the links are created
+
+## Data:
+- Only skeletons
+- Skeletons and models
+- All
+
+## Import config
+Opens file browser dialog, and starts the importing process on the selected file.
+
 # Export
-![image](https://user-images.githubusercontent.com/48679831/172020249-340bf01a-474f-4d9e-b493-5d9e13176747.png)
+![image](https://user-images.githubusercontent.com/48679831/179423245-9815fe02-f495-4440-a419-86f04b80697c.png)
 
 ## Validate setup
 Runs validation on the node tree setup and reports the results in a pop-up window.
@@ -27,18 +47,18 @@ Runs validation on the node tree setup and reports the results in a pop-up windo
 ![image](https://user-images.githubusercontent.com/48679831/171966522-9af3f490-3fed-4a12-8570-0cce67933008.png)
 
 ## Directory
-The directory where the model.cfg file should be created during export.
-## Ignore errors
-- True: export the data to model.cfg format regardless of it's faults (NOT RECOMMENDED, USE FOR DEBUGGING ONLY)
-- False: only export data to model.cfg format if it passes validation
+The directory where the model.cfg file should be created during export. (The property is red when not set)
+## Ignore errors (The label turns red when the setting is On)
+- On: export the data to model.cfg format regardless of it's faults (NOT RECOMMENDED, USE FOR DEBUGGING ONLY)
+- Off: only export data to model.cfg format if it passes validation
 ## Open file
-- True: the model.cfg file is automatically opened in the default text editor after export
-- False: the model.cfg file is not opened after export
+- On: the model.cfg file is automatically opened in the default text editor after export
+- Off: the model.cfg file is not opened after export
 ## Export config
 If an existing directory is set as export directory, creates model.cfg file and exports data.
 
 # Presets
-![image](https://user-images.githubusercontent.com/48679831/172072701-80cf1e8a-735d-42ef-878a-3f1364ab4828.png)
+![image](https://user-images.githubusercontent.com/48679831/179423466-aa5835c7-4092-40e1-9169-cf89f43715e7.png)
 
 ## Node setup presets
 Lists all available presets both built-in and custom (visit the [presets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node-setup-presets) page for more into).
