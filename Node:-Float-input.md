@@ -2,7 +2,9 @@
 The node returns a simple float value.
 
 # Node
-![image](https://user-images.githubusercontent.com/48679831/171059093-3fe7a706-52a5-4c34-b5f2-f461e97e7568.png)
+![image](https://user-images.githubusercontent.com/48679831/179427934-912dced6-573e-4b61-840e-8a7ec62c70c7.png)
 
 ## Properties
 - Value: floating point number value
+
+(The floating point values have options to treat them as degrees units, these values are converted to radians during processing)
