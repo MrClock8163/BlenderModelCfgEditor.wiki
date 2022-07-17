@@ -2,7 +2,7 @@
 This node returns a float value.
 
 # Node
-![image](https://user-images.githubusercontent.com/48679831/171059359-969f53fb-e066-4126-b847-76babe90a1fc.png)
+![image](https://user-images.githubusercontent.com/48679831/179427903-9c3300c4-a4ff-4f6d-8314-e8d39e81e10f.png)
 
 ## Properties
 - Operation type:
@@ -14,3 +14,5 @@ This node returns a float value.
 ## Inputs:
 - A: A value
 - B: B value
+
+(The floating point values have options to treat them as degrees units, these values are converted to radians during processing)
