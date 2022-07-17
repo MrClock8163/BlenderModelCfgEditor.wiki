@@ -1,3 +1,9 @@
+# Arma 3 Tools
+![image](https://user-images.githubusercontent.com/48679831/179422856-aaaee3de-38ee-4c52-aa48-3960114b553b.png)
+
+## Path
+Path to the installation folder of the official Arma 3 Tools from steam. The path is required to be set for the import functions to work.
+
 # Color settings
 ![image](https://user-images.githubusercontent.com/48679831/172020922-85f4c9a9-f865-4a61-b4e3-fb00e81d186d.png)
 
@@ -20,7 +26,7 @@ Default colors:
 ![image](https://user-images.githubusercontent.com/48679831/170973316-139cdc46-1957-4dec-bb34-9dfb091e0cbd.png)
 
 # Validation settings
-![image](https://user-images.githubusercontent.com/48679831/172020934-c57cad48-f51f-49bf-af04-4c856dde1c29.png)
+![image](https://user-images.githubusercontent.com/48679831/179422897-69f98dcd-c125-4338-ae93-eb26837c5f37.png)
 
 ## Warnings are errors
 - Enabled: validation fails on errors and warnings as well
