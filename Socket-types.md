@@ -11,4 +11,4 @@ As a baseline, sockets can only be linked to a socket of the same type, with a f
 
 # Types
 
-![image](https://user-images.githubusercontent.com/48679831/171256234-b15ceedb-2908-4ed4-8fdb-ee895dd77705.png)
+![image](https://user-images.githubusercontent.com/48679831/179422373-f3fc580f-3113-479e-8b87-b2f754d0fe02.png)
