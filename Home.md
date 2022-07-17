@@ -20,6 +20,7 @@ Set of nodes included in the addon (may not be complete depending on the time of
   - [Header tools](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Header-tools)
 - Technicalities
   - [Naming rules](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Naming-rules)
+  - [Import](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Import)
   - [Validation and export](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Validation-and-export)
   - [Setup presets](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node-setup-presets)
   - [Custom node scripts](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-scripts)
