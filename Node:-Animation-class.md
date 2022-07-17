@@ -4,7 +4,7 @@ This node represents a generic animation animation with all it's properties expo
 ![image](https://user-images.githubusercontent.com/48679831/171047136-32cda0fa-0cf5-45e6-8085-f0ccfcd1621b.png)
 
 # Node
-![image](https://user-images.githubusercontent.com/48679831/177414405-06e082a2-f2d2-4934-bbda-e0ac0460ad9c.png)
+![image](https://user-images.githubusercontent.com/48679831/179427278-0c20e0a1-db16-43e3-b120-22d55a9471aa.png)
 
 ## Properties
 - Name: name of the animation class, all animations must have unique names and follow the [naming rules](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Naming-rules)
@@ -43,6 +43,8 @@ This node represents a generic animation animation with all it's properties expo
   - Target offset: finishing offset along the axis
   - Target angle: finishing angle around the axis
   - Unhide threshold: unhide the selection once the source reaches the threshold
+
+(The floating point values have options to treat them as degrees units, these values are converted to radians during processing)
 
 # Sidebar
 ![image](https://user-images.githubusercontent.com/48679831/177416406-68420a45-c628-411a-94b2-e6b561c2f9c2.png)
