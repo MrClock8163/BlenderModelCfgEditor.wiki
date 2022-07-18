@@ -31,4 +31,26 @@ There may be scenarios when not all data is needed from the config to be importe
 - All: all data is imported
 
 ## Process
-WORK IN PROGRESS
+In order to spare the need for an entirely custom syntax parser, the addon makes use of the Arma 3 Tools, as well as the built-in modules of Blender.
+
+1. File browser window pops up to select file to import
+2. Import options are saved
+3. The CfgConvert.exe is called to convert the model.cfg to .xml format and saved to the active temporary folder
+4. XML format file is read and parsed to an ElementTree object
+5. ElementTree is translated to a custom class structure to support easier processing
+6. Class structure is processed and nodes are created
+   - Class nodes are created
+   - Relevant connecting nodes are created
+   - Links are created according to the options
+   - Node values are set
+
+## Result
+### Node tree
+![image](https://user-images.githubusercontent.com/48679831/179607951-7d3d09a0-e065-4974-ac77-47fb2166555c.png)
+
+A note is created to indicate that the node tree is an imported setup, and also marks the path to the original file
+
+## Logging
+![image](https://user-images.githubusercontent.com/48679831/179608563-6c19ba17-2374-4f49-89d0-f660f37c8ccb.png)
+
+To make debugging easier, some measure of logging is present in the importer functions.
