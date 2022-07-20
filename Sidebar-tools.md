@@ -19,7 +19,7 @@ This function is used in conjunction with the data inspector nodes. Visit the [D
 When executed, this function executes the active data inspector nodes present in the node tree. They allow users to preview the output data of various nodes of the setup without validation taking place, therefor helping debugging if needed. The inspected data is printed out to the system console.
 
 # Import
-![image](https://user-images.githubusercontent.com/48679831/179423603-a66acddd-8ccf-4f0f-ad61-cc7fca1bd41f.png)
+![image](https://user-images.githubusercontent.com/48679831/180068417-75c18824-59f2-4b3d-ab18-745c42a20354.png)
 
 The contents of the panel are only enabled if the Arma 3 Tools installation folder is set in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences).
 
@@ -35,11 +35,16 @@ Visit the [import](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Imp
 - Skeletons and models
 - All
 
+## Expressions: simple mathematical expressions are supported for four floating point values of animations
+- Evaluate: try to evaluate all the expressions and directly import the resulting value (default value is 0 for when the evaluation fails)
+- Preserve: create [Simple expression](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Simple-expression) nodes for all values (even simple float values)
+- Auto: evaluate simple floating point values, and only preserve actual expressions in nodes
+
 ## Import config
 Opens file browser dialog, and starts the importing process on the selected file.
 
 # Export
-![image](https://user-images.githubusercontent.com/48679831/179423245-9815fe02-f495-4440-a419-86f04b80697c.png)
+![image](https://user-images.githubusercontent.com/48679831/180068211-fcd79f8b-aa6c-4bf0-b4cc-8754b9204a21.png)
 
 ## Validate setup
 Runs validation on the node tree setup and reports the results in a pop-up window.
