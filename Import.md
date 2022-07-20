@@ -7,6 +7,8 @@ While the addon contains versatile nodes that allow for a wide variety of setups
 ## Fair warning
 The import function is only a utility tool in the addon, it is not the main point of it. An imported config is inherently cluttered with nodes, hard to read, manage and navigate. Often times it may be better to recreate the configuration from scratch rather than importing it.
 
+Because of the complications that the syntax of the model.cfg files introduces, there may be bugs during import (certain model.cfg files may even cause fatal errors that stop the importing). It is best that if a model config was imported, the node structure is checked against the original file manually to correct errors if something went wrong.
+
 # Limitations
 - CfgConvert.exe is required from the official Arma 3 Tools for preprocessing of the config
 - the model config must be syntactically correct and without errors
