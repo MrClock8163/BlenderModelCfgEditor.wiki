@@ -4,6 +4,9 @@ The addon would not be complete without a way to bring already existing model co
 
 While the addon contains versatile nodes that allow for a wide variety of setups, due to the nature of the written model.cfg syntax, and the own inner workings of Blender, there are limitations to the importer functionality.
 
+## Fair warning
+The import function is only a utility tool in the addon, it is not the main point of it. An imported config is inherently cluttered with nodes, hard to read, manage and navigate. Often times it may be better to recreate the configuration from scratch rather than importing it.
+
 # Limitations
 - CfgConvert.exe is required from the official Arma 3 Tools for preprocessing of the config
 - the model config must be syntactically correct and without errors
