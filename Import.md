@@ -50,6 +50,8 @@ The importer supports simple mathematical expressions in the floating point valu
 - Preserve: preserve all expressions (including simple floating points) in [Simple expression](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Simple-expression) nodes
 - Auto: evaluate simple floating point values and preserve actual expressions
 
+Because python does not accept leading zeros in numbers, and does not know the "rad" keyword (it is handled differently anyway), if the expressions are not simple floating point numbers in string format, they are preprocessed before trying to evaluate them. The preprocess includes trying to separate the "rad" keyword if present, and running through a function that strips leading zeros. This process does not accept certain syntax variations (like having "-rad" or having the entire expression inside parenthesis, "rad" is only recognized if it is the first 3 characters in the expression).
+
 If an expression could not be evaluated for some reason, a warning is printed to the import log.
 
 ## Process
