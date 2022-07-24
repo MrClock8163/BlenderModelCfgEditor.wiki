@@ -78,9 +78,10 @@ Set of nodes included in the addon (may not be complete depending on the time of
     - [Float compare](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Float-compare)
     - [String input](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-String-input)
     - [Basic math](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Basic-math)
-    - [Simple expression](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Simple-expression)
     - [Basic logic](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Basic-logic)
   - Miscellaneous
     - [Data inspector](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Data-inspector)
     - [Custom script](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Custom-script)
+    - [Simple expression](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Simple-expression)
+    - [Dummy parent](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Parent)
     - [Socket demostrative](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Socket-demostrative)
