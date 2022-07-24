@@ -19,11 +19,15 @@ This function is used in conjunction with the data inspector nodes. Visit the [D
 When executed, this function executes the active data inspector nodes present in the node tree. They allow users to preview the output data of various nodes of the setup without validation taking place, therefor helping debugging if needed. The inspected data is printed out to the system console.
 
 # Import
-![image](https://user-images.githubusercontent.com/48679831/180068417-75c18824-59f2-4b3d-ab18-745c42a20354.png)
+![image](https://user-images.githubusercontent.com/48679831/180662272-89af1934-bb1d-4f24-8c60-a578f30fef98.png)
 
 The contents of the panel are only enabled if the Arma 3 Tools installation folder is set in the [addon preferences](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Addon-preferences).
 
 Visit the [import](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Import) page for more information on the import process.
+
+## Detect presets:
+- Skeletons: try to detect simple preset skeleton classes (Default, OFP2_ManSkeleton)
+- Models: try to detect simple preset model classes (Default, ArmaMan, copy class)
 
 ## Links
 - None: none of the links are created
