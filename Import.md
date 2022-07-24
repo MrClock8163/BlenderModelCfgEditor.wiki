@@ -19,7 +19,15 @@ Because of the complications that the syntax of the model.cfg files introduces, 
 # Import process
 
 ## Settings
-![image](https://user-images.githubusercontent.com/48679831/179426517-fa75b7dd-f5ee-48f0-8059-d7c3603c126f.png)
+![image](https://user-images.githubusercontent.com/48679831/180662324-9df2c0bf-94aa-438c-808a-0e01bb92a3a1.png)
+
+### Detect presets
+The importer can be told to try to identify some typical preset classes. The setting can be enabled for Skeletons and Models.
+Identification is mainly based on the name of the class, and a few other characteristics.
+
+Can identify:
+- Skeletons: Default and OFP2_ManSkeleton
+- Models: Default, ArmaMan and copy class
 
 ### Links
 Due to the Blender API, the real bottleneck is not the processing of the config or the creation of the nodes, but the creation of links between the nodes. For this reason, a setting is present to limit the created links if need be, as limiting the number of links speeds up the process significantly. If not all links are created, the connections need to be reconstructed by hand, and inheritance settings may break.
@@ -28,12 +36,21 @@ Due to the Blender API, the real bottleneck is not the processing of the config 
 - Only essentials: parenting links, unique value links (sections, inherit bones etc.) are created, but links to list type nodes are omitted
 - All: all links are created (slowest, but most accurate)
 
-### Data:
+### Data
 There may be scenarios when not all data is needed from the config to be imported.
 
 - Only skeletons: only the skeletons are imported
 - Skeletons and models: skeletons and models are imported too, but animations are ignored
 - All: all data is imported
+
+### Expressions
+The importer supports simple mathematical expressions in the floating point value of animations. Depending on the setting, the values can be all preserved, or be tried to be evaluated an only the results stored.
+
+- Evaluate: try to evaluate all expressions and feed the results back into the animation nodes directly (default value is 0 for when the evaluation fails)
+- Preserve: preserve all expressions (including simple floating points) in [Simple expression](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Node:-Simple-expression) nodes
+- Auto: evaluate simple floating point values and preserve actual expressions
+
+If an expression could not be evaluated for some reason, a warning is printed to the import log.
 
 ## Process
 In order to spare the need for an entirely custom syntax parser, the addon makes use of the Arma 3 Tools, as well as the built-in modules of Blender.
