@@ -4,10 +4,14 @@ The only restriction is that it cannot produce skeleton or model classes (techni
 For more information, visit the [Custom node scripts](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-scripts) page.
 
 # Node
-![image](https://user-images.githubusercontent.com/48679831/174244768-e491cde2-68ec-424b-bfe3-82da6e49c8f6.png)
+![image](https://user-images.githubusercontent.com/48679831/184507392-df522de8-e45c-4d21-ab7c-c586f83ab4dc.png)
 
 ## Properties
 - Script: executable python script data object (either written or opened in the Text editor workspace)
+- Data:
+  - Universal data (number, string, bone, animation, list, etc.)
+  - Skeleton class
+  - Model class
 - Inputs: number of input sockets the selected script needs
 
 ## Inputs:
