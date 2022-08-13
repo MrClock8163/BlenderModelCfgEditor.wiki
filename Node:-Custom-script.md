@@ -1,6 +1,5 @@
 # Output data
 The output of this node can be virtually anything. Due to the universal input and output sockets, anything can be connected to it, and it can be connected to anything.
-The only restriction is that it cannot produce skeleton or model classes (technically it can, but it will not be recognized during export).
 For more information, visit the [Custom node scripts](https://github.com/MrClock8163/BlenderModelCfgEditor/wiki/Custom-node-scripts) page.
 
 # Node
