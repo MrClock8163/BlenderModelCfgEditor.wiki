@@ -19,7 +19,7 @@ Since a node script is a very specific application, it is not recommended to mak
 ## Output
 The output of the script must be set into a variable called `result`, if the variable is not present in the script, the node will return `""`.
 
-The output data can practically be anything from numbers, strings, bones, lists. It is important to note though that returning a skeleton or model class from this node is pointless, because the processing of the node tree looks for those in the respective hard-coded skeleton and model class nodes.
+The output data can practically be anything from numbers, strings, bones, lists. If the output data is a skeleton or model class, the node has to be set to that data type.
 
 # Data structure
 The addon uses a set of underlying classes to translate the visual node tree, to the format of the model configs. These classes can be used in custom node scripts to emulate the output of other hard-coded nodes of the addon as needed. The classes can be accessed through one of the sub-modules of the addon.
